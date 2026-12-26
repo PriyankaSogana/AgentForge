@@ -1,0 +1,21 @@
+# Runtime dependencies, pinned to the versions the test-suite was run against.
+# Upgrade deliberately (and re-run tests); do not use open ranges in production.
+fastapi==0.168.1
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+python-multipart==0.0.34
+httpx==0.29.0
+httpcore==1.0.9
+orjson==3.13.0
+loguru==0.8.0
+# Google Gen AI SDK
+google-genai==3.12.0
+
+# Declared for Phase 1 (PostgreSQL). Not imported by application code yet.
+sqlalchemy[asyncio]==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.2.9
+argon2-cffi==25.1.0
+PyJWT==2.10.1

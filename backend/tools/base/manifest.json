@@ -1,0 +1,8 @@
+{
+    "name": "base_tool",
+    "version": "1.0.0",
+    "description": "Base AgentForge tool",
+    "author": "AgentForge",
+    "permissions": [],
+    "enabled": true
+}
