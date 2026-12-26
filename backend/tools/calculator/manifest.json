@@ -1,0 +1,8 @@
+{
+    "name": "calculator",
+    "version": "1.0.0",
+    "description": "Perform mathematical calculations",
+    "author": "AgentForge",
+    "permissions": [],
+    "enabled": true
+}
